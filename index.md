@@ -32,7 +32,7 @@ Across these fields, his work combines historical inquiry, mathematical analysis
 A practice-oriented history of scientific knowledge, from historical astronomical sources to contemporary computational technologies.
 
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+<div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; margin-top: 40px; margin-bottom: 40px;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/astronomicalcultures.jpg' | relative_url }}" alt="" style="width: 100%; display: block;">
     </div>
@@ -47,7 +47,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 
 
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+<div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; margin-top: 40px; margin-bottom: 40px;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/digitalhumanities.png' | relative_url }}" alt="" style="width: 100%; display: block;">
     </div>
@@ -62,7 +62,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 
 
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+<div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; margin-top: 40px; margin-bottom: 40px;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/wall street computer review.png' | relative_url }}" alt="" style="width: 100%; display: block;">
      </div>
