@@ -53,13 +53,23 @@ Historical inquiry into AI as a regime of collective memory and the changing rel
 
 International collaborations combining historical scholarship, mathematical expertise and computer science.
 
-## ALFA — Shaping a European Scientific Scene: Alfonsine Astronomy
 
-ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR
 
-Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe.
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+    <div style="flex: 0 0 150px;">
+      <a href="https://alfa.hypotheses.org/" target="_blank" style="display: block; border-radius: 5px; overflow: hidden; transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)';" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none';">
+        <img src="{{ '/assets/ALFA.png' | relative_url }}" alt="" style="width: 100%; display: block;">
+      </a>
+    </div>
+    <div style="flex: 1; min-width: 250px;">
+      <h2 style="margin-top: 0;">ALFA — Shaping a European Scientific Scene: Alfonsine Astronomy</h2>
+      <p><strong>ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR</strong></p>
+      <p>Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe.</p>
+      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a>
+      <a href="https://alfa.obspm.fr/about">Official Medieval Skies digital exhibition</a>
+    </div>
+  </div>
 
-[Official ERC projet record](https://cordis.europa.eu/project/id/723085) - [Medieval Skies digital exhibition](https://alfa.obspm.fr/about)
 
 ## DISHAS - Digital Information System for the History of Astral Sciences
 
