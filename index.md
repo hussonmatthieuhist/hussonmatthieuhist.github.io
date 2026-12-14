@@ -34,7 +34,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
     <div style="flex: 0 0 150px;">
-      <img src="{{ '/assets/astronomicalcultures.png' | relative_url }}" alt="" style="width: 100%; display: block;">
+      <img src="{{ '/assets/astronomicalcultures.jpg' | relative_url }}" alt="" style="width: 100%; display: block;">
       </a>
     </div>
     <div style="flex: 1; min-width: 250px;">
