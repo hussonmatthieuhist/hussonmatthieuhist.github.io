@@ -1,21 +1,5 @@
 ---
 layout: home
-
-<style>
-  .home hr {
-    margin-top: 60px;
-    margin-bottom: 35px;
-  }
-
-  .home h1 {
-    margin-bottom: 25px;
-  }
-
-  .home p {
-    line-height: 1.7;
-  }
-</style>
-
 title: Accueil
 ---
 
