@@ -238,9 +238,6 @@ Collective publications on astronomical computation, manuscript cultures and dig
 
 - Husson, M. “Ways to Read a Table: Reading and Interpolation Algorithms in Some Early Fourteenth Century Double Entry Tables.” Journal for the History of Astronomy 43 (2012): 299–319.
 
-## Editorial Work
-
-Editor of the Alfonsine Astronomy book series (Brepols), since 2019.
 
 ---
 
@@ -257,7 +254,7 @@ Editor of the Alfonsine Astronomy book series (Brepols), since 2019.
 
 - Scientific Delegate for AI and SSH — CNRS Humanities and Social Sciences, since 2025.
 - Steering committees — AISSAI and PRAIRIE/PSAI, since 2025.
-- Editor-in-chief — Alfonsine Astronomy, Brepols, since 2019.
+- Editor — Alfonsine Astronomy, Brepols, since 2019.
 - Member — French National Committee for the History and Philosophy of Science and Technology, since 2026.
 - Executive and scientific boards — European Society for the History of Science (ESHS), 2014-2026; Treasurer — Commission for the History of Ancient and Medieval Astronomy (CHAMA), since 2017.
 
