@@ -65,7 +65,7 @@ International collaborations combining historical scholarship, mathematical expe
       <h2 style="margin-top: 0;">ALFA — Shaping a European Scientific Scene: Alfonsine Astronomy</h2>
       <p><strong>ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR</strong></p>
       <p>Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe.</p>
-      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a>
+      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a> -
       <a href="https://alfa.obspm.fr/about">Official Medieval Skies digital exhibition</a>
     </div>
   </div>
