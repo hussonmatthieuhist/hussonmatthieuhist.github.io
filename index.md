@@ -27,7 +27,8 @@ His current research also addresses the history of artificial intelligence and t
 Across these fields, his work combines historical inquiry, mathematical analysis and interdisciplinary collaboration to understand how scientific communities produce, organize, transmit and transform knowledge through their intellectual and material practices.
 
 ---
-# Research
+
+# Research topics
 
 A practice-oriented history of scientific knowledge, from historical astronomical sources to contemporary computational technologies.
 
