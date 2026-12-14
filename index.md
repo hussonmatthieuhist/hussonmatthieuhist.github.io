@@ -77,7 +77,7 @@ Combining the historical analysis of diagrams across cultural traditions with ne
 
 [ANR project record](https://anr.fr/Project-ANR-22-CE38-0014) - [Research blog](https://eida.hypotheses.org/) - [Technical research](https://diagram-vectorization.github.io/)
 
-## AIKIDO - Hybrid AI for Interpretable and Trustworthy Knowledge Extraction from Historical Tabular Documents
+## HAIKIDO - Hybrid AI for Interpretable and Trustworthy Knowledge Extraction from Historical Tabular Documents
 
 ANR · 2026–2030 · CO-LEAD
 
