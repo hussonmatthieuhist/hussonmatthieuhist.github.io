@@ -14,6 +14,8 @@ title: Accueil
   </div>
 </div>
 
+<div style="clear: both; margin-bottom: 50px;"></div>
+
 ---
 
 # Présentation
@@ -25,6 +27,8 @@ He was the principal investigator of the ERC Consolidator Grant ALFA on Alfonsin
 His current research also addresses the history of artificial intelligence and the transformations of knowledge practices associated with computational technologies. Since 2025, he has served as Scientific Delegate for AI at CNRS Humanities and Social Sciences.
 
 Across these fields, his work combines historical inquiry, mathematical analysis and interdisciplinary collaboration to understand how scientific communities produce, organize, transmit and transform knowledge through their intellectual and material practices.
+
+<div style="clear: both; margin-bottom: 50px;"></div>
 
 ---
 
@@ -41,7 +45,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
       <h2 style="margin-top: 0;">History of astronomical cultures</h2>
       <p><strong>European astronomy, c. 1200–1830, with a focus on Alfonsine astronomy, the mathematical and textual practices of astronomers, and the histories they wrote about their discipline.
 </strong></p>
-      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a> -
+      <a href="https://alfa.hypotheses.org">Official ERC projet record</a> -
       <a href="https://alfa.obspm.fr/about">Official Medieval Skies digital exhibition</a>
     </div>
   </div>
@@ -56,8 +60,8 @@ A practice-oriented history of scientific knowledge, from historical astronomica
       <h2 style="margin-top: 0;">Digital Humanities and artificial intelligence</h2>
       <p><strong>Digital scholarly editions, quantitative analysis of historical numerical tables, and computer vision methods for studying astronomical diagrams across cultural traditions.
 </strong></p>
-      <a href="[https://dishas.obspm.fr/)">DISHAS Platform</a> -
-      <a href="https:////eida.hypotheses.org/">EIDA research blog</a>
+      <a href="https://dishas.obspm.fr/">DISHAS Platform</a> -
+      <a href="https://eida.hypotheses.org/">EIDA research blog</a>
     </div>
   </div>
 
@@ -73,6 +77,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
      </div>
   </div>
 
+<div style="clear: both; margin-bottom: 50px;"></div>
 
 --- 
 
@@ -84,6 +89,7 @@ International collaborations combining historical scholarship, mathematical expe
 ## ALFA - Shaping a European Scientific Scene: Alfonsine Astronomy
 
 ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR
+
 Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe
 
 [Project website](https://alfa.hypotheses.org/) - [Medieval Skies digital exhibition](https://alfa.obspm.fr/about)
@@ -114,6 +120,8 @@ ANR · 2026–2030 · CO-LEAD
 Developing methods for extracting and interpreting information in historical tables.
 
 [Project presentation (Teklia)](https://www.teklia.com/anr-haikido)
+
+<div style="clear: both; margin-bottom: 50px;"></div>
 
 ---
 
@@ -203,7 +211,6 @@ Collective publications on astronomical computation, manuscript cultures and dig
       </ul>
     </div>
   </div>
-
 </div>
 
 <div style="clear: both; margin-bottom: 50px;"></div>
@@ -258,7 +265,7 @@ Editor-in-chief of the Alfonsine Astronomy book series (Brepols), since 2019.
 
 ---
 
-# Activites
+# Activities
 
 ## AI for the Social Sciences and Humanities / The Social Sciences and Humanities for AI
 
@@ -266,7 +273,7 @@ OCTOBER 2026 · UNIVERSITY OF CHICAGO
 
 Co-organization of the CNRS–UChicago workshop exploring new forms of dialogue between AI research and SSH practices.
 
-[Workshop programme](https://datascience.uchicago.edu  ai-for-the-social-sciences-and-humanities-the-social-science-and-humanities-for-ai-workshop/)
+[Workshop programme](https://datascience.uchicago.edu/ai-for-the-social-sciences-and-humanities-the-social-science-and-humanities-for-ai-workshop/)
 
 ## Public courses
 
