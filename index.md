@@ -31,21 +31,50 @@ Across these fields, his work combines historical inquiry, mathematical analysis
 
 A practice-oriented history of scientific knowledge, from historical astronomical sources to contemporary computational technologies.
 
-## History of astronomical cultures
 
-European astronomy, c. 1200–1830, with a focus on Alfonsine astronomy, the mathematical and textual practices of astronomers, and the histories they wrote about their discipline.
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+    <div style="flex: 0 0 150px;">
+      <img src="{{ '/assets/astronomicalcultures.png' | relative_url }}" alt="" style="width: 100%; display: block;">
+      </a>
+    </div>
+    <div style="flex: 1; min-width: 250px;">
+      <h2 style="margin-top: 0;">History of astronomical cultures</h2>
+      <p><strong>European astronomy, c. 1200–1830, with a focus on Alfonsine astronomy, the mathematical and textual practices of astronomers, and the histories they wrote about their discipline.
+</strong></p>
+      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a> -
+      <a href="https://alfa.obspm.fr/about">Official Medieval Skies digital exhibition</a>
+    </div>
+  </div>
 
-[ALFA / Medieval Skies exhibition](https://alfa.obspm.fr/about)
 
-## Digital Humanities and artificial intelligence
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+    <div style="flex: 0 0 150px;">
+      <img src="{{ '/assets/digitalhumanities.png' | relative_url }}" alt="" style="width: 100%; display: block;">
+      </a>
+    </div>
+    <div style="flex: 1; min-width: 250px;">
+      <h2 style="margin-top: 0;">Digital Humanities and artificial intelligence</h2>
+      <p><strong>Digital scholarly editions, quantitative analysis of historical numerical tables, and computer vision methods for studying astronomical diagrams across cultural traditions.
+</strong></p>
+      <a href="[https://dishas.obspm.fr/)">DISHAS Platform</a> -
+      <a href="https:////eida.hypotheses.org/">EIDA research blog</a>
+    </div>
+  </div>
 
-Digital scholarly editions, quantitative analysis of historical numerical tables, and computer vision methods for studying astronomical diagrams across cultural traditions.
 
-[DISHAS Platform](https://dishas.obspm.fr/) - [EIDA research blog](https://eida.hypotheses.org/)
 
-## History of artificial intelligence
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+    <div style="flex: 0 0 150px;">
+      <img src="{{ '/assets/wall street computer review.png' | relative_url }}" alt="" style="width: 100%; display: block;">
+      </a>
+    </div>
+    <div style="flex: 1; min-width: 250px;">
+      <h2 style="margin-top: 0;">History of artificial intelligence</h2>
+      <p><strong>Historical inquiry into AI as a regime of collective memory and the changing relations between scientific knowledge, cognitive practices and technical systems. Dialogue between AI and the social sciences and humanities.</strong></p>
+     </div>
+  </div>
 
-Historical inquiry into AI as a regime of collective memory and the changing relations between scientific knowledge, cognitive practices and technical systems. Dialogue between AI and the social sciences and humanities.
+
 
 --- 
 
