@@ -238,7 +238,7 @@ Collective publications on astronomical computation, manuscript cultures and dig
 
 - Husson, M. “Ways to Read a Table: Reading and Interpolation Algorithms in Some Early Fourteenth Century Double Entry Tables.” Journal for the History of Astronomy 43 (2012): 299–319.
 
-
+<div style="clear: both; margin-bottom: 50px;"></div>
 ---
 
 # Academic service
@@ -258,6 +258,7 @@ Collective publications on astronomical computation, manuscript cultures and dig
 - Member — French National Committee for the History and Philosophy of Science and Technology, since 2026.
 - Executive and scientific boards — European Society for the History of Science (ESHS), 2014-2026; Treasurer — Commission for the History of Ancient and Medieval Astronomy (CHAMA), since 2017.
 
+<div style="clear: both; margin-bottom: 50px;"></div>
 ---
 
 # Activities
