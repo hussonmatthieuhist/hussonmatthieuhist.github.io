@@ -240,9 +240,7 @@ Collective publications on astronomical computation, manuscript cultures and dig
 
 ## Editorial Work
 
-Editor-in-chief of the Alfonsine Astronomy book series (Brepols), since 2019.
-
-[Book series](Book series)
+Editor of the Alfonsine Astronomy book series (Brepols), since 2019.
 
 ---
 
