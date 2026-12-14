@@ -73,8 +73,8 @@ A practice-oriented history of scientific knowledge, from historical astronomica
   </div>
 
 
-
 --- 
+
 
 # Research projects
 
@@ -115,6 +115,7 @@ Developing methods for extracting and interpreting information in historical tab
 [Project presentation (Teklia)](https://www.teklia.com/anr-haikido)
 
 ---
+
 
 # Selected books and edited volumes
 
@@ -206,6 +207,7 @@ Collective publications on astronomical computation, manuscript cultures and dig
 
 <div style="clear: both; margin-bottom: 50px;"></div>
 ---
+
 
 # Selected articles and chapters
 
