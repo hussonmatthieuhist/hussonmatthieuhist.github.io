@@ -35,7 +35,6 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/astronomicalcultures.jpg' | relative_url }}" alt="" style="width: 100%; display: block;">
-      </a>
     </div>
     <div style="flex: 1; min-width: 250px;">
       <h2 style="margin-top: 0;">History of astronomical cultures</h2>
@@ -47,10 +46,10 @@ A practice-oriented history of scientific knowledge, from historical astronomica
   </div>
 
 
+
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/digitalhumanities.png' | relative_url }}" alt="" style="width: 100%; display: block;">
-      </a>
     </div>
     <div style="flex: 1; min-width: 250px;">
       <h2 style="margin-top: 0;">Digital Humanities and artificial intelligence</h2>
@@ -66,8 +65,7 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
     <div style="flex: 0 0 150px;">
       <img src="{{ '/assets/wall street computer review.png' | relative_url }}" alt="" style="width: 100%; display: block;">
-      </a>
-    </div>
+     </div>
     <div style="flex: 1; min-width: 250px;">
       <h2 style="margin-top: 0;">History of artificial intelligence</h2>
       <p><strong>Historical inquiry into AI as a regime of collective memory and the changing relations between scientific knowledge, cognitive practices and technical systems. Dialogue between AI and the social sciences and humanities.</strong></p>
@@ -82,22 +80,12 @@ A practice-oriented history of scientific knowledge, from historical astronomica
 
 International collaborations combining historical scholarship, mathematical expertise and computer science.
 
+## ALFA - Shaping a European Scientific Scene: Alfonsine Astronomy
 
+ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR
+Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
-    <div style="flex: 0 0 150px;">
-      <a href="https://alfa.hypotheses.org/" target="_blank" style="display: block; border-radius: 5px; overflow: hidden; transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)';" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none';">
-        <img src="{{ '/assets/ALFA.png' | relative_url }}" alt="" style="width: 100%; display: block;">
-      </a>
-    </div>
-    <div style="flex: 1; min-width: 250px;">
-      <h2 style="margin-top: 0;">ALFA — Shaping a European Scientific Scene: Alfonsine Astronomy</h2>
-      <p><strong>ERC CONSOLIDATOR GRANT · 2017–2023 · PRINCIPAL INVESTIGATOR</strong></p>
-      <p>Reconstructing the circulation, uses and transformations of a major astronomical tradition in late medieval Europe.</p>
-      <a href="https://https://alfa.hypotheses.org">Official ERC projet record</a> -
-      <a href="https://alfa.obspm.fr/about">Official Medieval Skies digital exhibition</a>
-    </div>
-  </div>
+[Project website](https://alfa.hypotheses.org/) - [Medieval Skies digital exhibition](https://alfa.obspm.fr/about)
 
 
 ## DISHAS - Digital Information System for the History of Astral Sciences
@@ -108,6 +96,7 @@ Developing a collaborative environment for editing, comparing and mathematically
 
 [Project website](https://dishas.obspm.fr/) - [Project Team](https://dishas.obspm.fr/team)
 
+
 ## EIDA - Editing and Analysing Historical Astronomical Diagrams with Artificial Intelligence
 
 ANR · 2023–2027 · CO-LEAD
@@ -115,6 +104,7 @@ ANR · 2023–2027 · CO-LEAD
 Combining the historical analysis of diagrams across cultural traditions with new computer vision methods.
 
 [ANR project record](https://anr.fr/Project-ANR-22-CE38-0014) - [Research blog](https://eida.hypotheses.org/) - [Technical research](https://diagram-vectorization.github.io/)
+
 
 ## HAIKIDO - Hybrid AI for Interpretable and Trustworthy Knowledge Extraction from Historical Tabular Documents
 
