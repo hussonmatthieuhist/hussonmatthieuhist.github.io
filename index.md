@@ -246,3 +246,9 @@ International workshop at the University of Science and Technology of China.
 
 ### Global History of Astronomy on Primary Sources · JUNE 2027 · PARIS
 International summer school organized at the Bibliothèque nationale de France and Paris Observatory.
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/@embedpdf/viewer@3/dist/embedpdf.js"></script>
+
+<embedpdf-viewer src="assets/DR Husson CV (2)-1.pdf" style="height: 100vh"></embedpdf-viewer>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/@embedpdf/viewer@3/dist/embedpdf.js"></script>
